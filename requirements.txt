@@ -1,0 +1,22 @@
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.36.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+
+# Quantization support
+bitsandbytes>=0.41.0
+optimum>=1.16.0
+onnx>=1.15.0
+onnxruntime>=1.16.0
+
+# Benchmarking and validation
+pillow>=10.0.0
+numpy>=1.24.0
+tqdm>=4.66.0
+psutil>=5.9.0
+
+# Optional: for advanced quantization
+# auto-gptq>=0.6.0
+# neural-compressor>=2.3.0

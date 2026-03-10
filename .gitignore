@@ -1,0 +1,140 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Model Files and Cache
+model_cache/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.onnx_data
+
+# Quantized Models (large files)
+quantized_models/
+onnx_models/
+
+# Generated Outputs
+embeddings/
+benchmarks/
+calibration_data/
+*.npy
+*.npz
+
+# Logs
+*.log
+logs/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Test Scripts (Development/Testing)
+test_*.py
+*_test.py
+benchmark.py
+benchmark_onnx.py
+compare_models.py
+embedding_speed_test.py
+optimized_speed_test.py
+speed_test.py
+quick_onnx_test.py
+quickstart.py
+
+# Scripts with hardcoded paths or development artifacts
+run_quantization.bat
+run_quantization.sh
+
+# Output JSON files with results
+*_results.json
+*_report.json
+*_comparison.json
+*_embeddings_*.json
+
+# Large data files
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# Cython debug symbols
+cython_debug/
